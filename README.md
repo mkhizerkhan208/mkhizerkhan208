@@ -8,6 +8,7 @@
   <a href="https://mkhizerkhan208.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/muhammadkhizrkhan/">LinkedIn</a> ·
   <a href="https://www.linkedin.com/company/axelink-systems/">Axelink Systems</a> ·
+  <a href="https://dev.to/mkhizerkhan208">DEV.to</a> ·
   <a href="mailto:mkhizerkhan997@gmail.com">Email</a>
 </p>
 
@@ -33,7 +34,7 @@
 *All brands above are fictional concept sites.*
 
 ### 🐧 Learning DevOps in public
-I'm writing a free **"DevOps from zero"** series on LinkedIn: one visual class at a time.
+I'm writing a free **"DevOps from Zero"** series on LinkedIn and [DEV.to](https://dev.to/mkhizerkhan208): one visual class at a time.
 Linux → Bash → Networking → Git & GitHub → YAML & JSON → Docker → Kubernetes → CI/CD → Terraform → AWS & Azure.
 
 ### 🛠️ Tech I use
