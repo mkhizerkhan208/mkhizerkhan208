@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Muhammad Khizr Khan 👋</h1>
 <p align="center">
-  <b>Full-stack &amp; DevOps developer · Founder of Axelink Systems</b><br/>
+  <b>Full-stack &amp; DevOps developer · Business Owner of <a href="https://axelinksystems.com">axelinksystems.com</a></b><br/>
   I build cinematic 3D websites, SaaS web apps and the automation behind them.
 </p>
 
 <p align="center">
   <a href="https://mkhizerkhan208.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/muhammadkhizrkhan/">LinkedIn</a> ·
-  <a href="https://www.linkedin.com/company/axelink-systems/">Axelink Systems</a> ·
+  <a href="https://axelinksystems.com">Axelink Systems</a> ·
   <a href="https://dev.to/mkhizerkhan208">DEV.to</a> ·
   <a href="mailto:mkhizerkhan997@gmail.com">Email</a>
 </p>
@@ -18,7 +18,7 @@
 - **Cinematic, scroll-driven websites**: real-time 3D in Three.js, AI-video scroll sequences, GSAP and Lenis motion
 - **Full-stack web apps**: Next.js, TypeScript, Python/FastAPI, SQL, auth, payments and dashboards
 - **DevOps & automation**: Linux, Bash, Docker, CI/CD, cloud deploys, and business-systems automation
-- **Founder of [Axelink Systems](https://axelink-systems.axelinksystems.workers.dev)**: a studio building websites, apps and software for growing businesses
+- **Business Owner of [axelinksystems.com](https://axelinksystems.com)** (Axelink Systems): a studio building websites, apps and software for growing businesses
 
 ### 🧊 Featured work (live demos)
 | Project | What it shows |
